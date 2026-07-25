@@ -1,0 +1,46 @@
+.bg{
+    background-color: aqua;
+}
+.a{
+    width: 50px;
+    border-radius: 30px;
+}
+.b{
+    width: 300px;
+    border-radius: 50px;
+    border: 4px solid;
+    border-color: brown ;
+    
+}
+.b{
+    transition: .5s;
+}
+.b:hover{
+    transform: scale(1.1);
+}
+.c{
+    color: brown;
+}
+.d{
+    color: black;
+}
+.nav-link:hover {
+    border: 2px solid;
+    border-color: brown ;
+    background-color: brown;
+}
+.card-title{
+    text-align: center;
+}
+.e{
+    text-align: center;
+}
+.card{
+    transition: .5s;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+.sd{
+    background-color: aqua;
+}
